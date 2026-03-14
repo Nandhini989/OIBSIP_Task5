@@ -125,5 +125,4 @@ User Menu
 ## 👩‍💻 Author
 
 **Nandhini Patel**
-Java Development Intern
-Oasis Infobyte
+
